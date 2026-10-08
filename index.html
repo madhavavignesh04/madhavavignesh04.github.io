@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madhava Vignesh S | Entry-Level Data Analyst · SQL, Python, Dashboards</title>
+<meta name="description" content="Entry-level data analyst in Chennai. Analyzed 99,441 real e-commerce orders with SQL and Python, built a Streamlit dashboard, and presented Tor-based NLP research at ICCET 2026.">
+<meta name="theme-color" content="#0d1220">
+<meta property="og:type" content="website"><meta property="og:title" content="Madhava Vignesh S | Entry-Level Data Analyst"><meta property="og:description" content="SQL, Python and dashboards: 99,441 real orders analyzed, plus research presented at ICCET 2026."><meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1220'/%3E%3Ctext x='32' y='44' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='%235eb5ff'%3EMV%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Madhava Vignesh S","jobTitle":"Entry-level Data Analyst","email":"madhava.vigneshs@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"alumniOf":"Sathyabama Institute of Science and Technology","sameAs":["https://linkedin.com/in/madhavavignesh","https://github.com/madhavavignesh04"]}</script>
+<style>
+:root{--bg:#0d1220;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#e8edf8;--muted:#9aa8c7;--a:#5eb5ff;--b:#8b8cf5;--hl:#5a4d00;--code:#080c17;--c:#f472b6;--d:#fbbf24;--e:#34d399}
+@media (prefers-color-scheme:light){:root{--bg:#f6f8fc;--card:#fff;--line:rgba(25,35,80,.13);--text:#17213b;--muted:#566280;--a:#0b6cb8;--b:#4b4fc9;--hl:#fff3a3;--code:#10172c;--c:#d6338a;--d:#b86e00;--e:#0e9467}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font:16px/1.7 -apple-system,"Segoe UI",Inter,Calibri,Arial,sans-serif;background:radial-gradient(900px 480px at 8% -5%,rgba(94,181,255,.14),transparent 60%),radial-gradient(800px 480px at 98% 0,rgba(139,140,245,.14),transparent 60%),radial-gradient(700px 420px at 55% 105%,rgba(244,114,182,.12),transparent 60%),var(--bg);}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;padding:12px 22px}
+nav b{margin-right:auto;font-weight:700}nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.9rem}nav a:hover{color:var(--a)}
+.hero{padding:80px 0 30px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:30px;padding:5px 14px;font-size:.85rem;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#34d399}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.1;margin:18px 0 6px;letter-spacing:-1px}
+.role{font-size:1.2rem;font-weight:600;color:var(--a);margin:0 0 14px}
+.lead{color:var(--muted);max-width:720px;font-size:1.04rem}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 20px;border-radius:10px;border:1px solid var(--line);color:var(--text);background:var(--card);text-decoration:none;font-weight:600;transition:.2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.p{border:0;color:#fff;background:linear-gradient(90deg,var(--a),var(--b),var(--c))}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:38px}
+.stat,.card,.box{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.stat{padding:18px}.stat b{display:block;font-size:1.8rem;color:var(--a)}.stat span{color:var(--muted);font-size:.9rem}
+h2{font-size:1.6rem;margin:72px 0 6px;letter-spacing:-.4px}
+h2 small{display:block;font-size:.8rem;color:var(--a);letter-spacing:2px;text-transform:uppercase;margin-bottom:2px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:700px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.tab{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:30px;padding:8px 18px;font:inherit;font-weight:600}
+.tab.on{color:#fff;border:0;background:linear-gradient(90deg,var(--a),var(--b))}
+.panel{display:none;padding:22px}.panel.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(5px)}}
+.card{padding:26px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.box{padding:16px}.box b{color:var(--a)}
+h3{margin:0 0 6px;font-size:1.35rem}h4{margin:20px 0 6px;color:var(--a);font-size:1rem}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:2px 12px;margin:0 6px 6px 0;font-size:.84rem;color:var(--muted)}
+ul,ol{padding-left:22px;margin:6px 0 10px}li{margin-bottom:5px}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;font-weight:700;color:var(--b)}
+.ph{background:var(--hl);padding:0 4px;border-radius:4px;color:inherit}
+pre{background:var(--code);color:#cfe3ff;padding:14px;border-radius:12px;overflow-x:auto;font-size:.82rem;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--a);white-space:nowrap}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:.88rem}.flow i{color:var(--muted);font-style:normal}
+img{max-width:100%;border:1px solid var(--line);border-radius:12px;margin:8px 0}
+a{color:var(--a)}
+.js .rv{opacity:0;transform:translateY(16px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+footer{color:var(--muted);text-align:center;padding:50px 0 44px;font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+.g{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat:nth-child(1),.grid>.box:nth-child(6n+1),.tab:nth-child(1){--k:var(--a)}
+.stat:nth-child(2),.grid>.box:nth-child(6n+2),.tab:nth-child(2){--k:var(--b)}
+.stat:nth-child(3),.grid>.box:nth-child(6n+3),.tab:nth-child(3){--k:var(--c)}
+.stat:nth-child(4),.grid>.box:nth-child(6n+4),.tab:nth-child(4){--k:var(--d)}
+.grid>.box:nth-child(6n+5){--k:var(--e)}.grid>.box:nth-child(6n+6){--k:var(--a)}
+.stat,.grid>.box{border-top:3px solid var(--k,var(--a))}
+.stat b,.grid>.box b{color:var(--k,var(--a))}
+.tab{border-color:var(--k)}.tab.on{background:var(--k);color:#07101f}
+#p1{border-top:3px solid var(--a)}#p2{border-top:3px solid var(--b)}#p3{border-top:3px solid var(--c)}#p4{border-top:3px solid var(--d)}
+#roles h2 small{color:var(--a)}#projects h2 small{color:var(--c)}#adapt h2 small{color:var(--d)}#skills h2 small{color:var(--e)}#education h2 small{color:var(--b)}#contact h2 small{color:var(--c)}
+.tags span:nth-child(5n+1){border-color:var(--a);color:var(--a)}.tags span:nth-child(5n+2){border-color:var(--b);color:var(--b)}.tags span:nth-child(5n+3){border-color:var(--c);color:var(--c)}.tags span:nth-child(5n+4){border-color:var(--d);color:var(--d)}.tags span:nth-child(5n){border-color:var(--e);color:var(--e)}
+#projects .card:nth-of-type(1){border-left:4px solid var(--a)}
+#projects .card:nth-of-type(2){border-left:4px solid var(--c)}
+#projects .card:nth-of-type(2) h4,#projects .card:nth-of-type(2) summary,#projects .card:nth-of-type(2) th{color:var(--c)}
+#projects .card:nth-of-type(1) summary{color:var(--e)}
+.flow span:nth-child(4n+1){border-color:var(--a)}.flow span:nth-child(4n+3){border-color:var(--b)}.flow span:nth-child(4n+5){border-color:var(--c)}.flow span:nth-child(4n+7){border-color:var(--d)}
+[hidden]{display:none!important}.photo{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--a);display:block;margin:0 0 16px}.skip{position:absolute;left:-999px;top:8px;background:var(--bg);color:var(--text);padding:8px 14px;border-radius:8px;z-index:20}.skip:focus{left:8px}
+section[id]{scroll-margin-top:70px}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:4px}
+.btn.p{color:#06101f}
+@media (prefers-color-scheme:light){.btn.p{color:#fff}}
+#phone{color:inherit}
+</style>
+</head>
+<body>
+<a class="skip" href="#roles">Skip to content</a>
+<nav aria-label="Primary"><div class="wrap"><b>Madhava Vignesh S</b><a href="#roles">Roles</a><a href="#projects">Projects</a><a href="#adapt">Approach</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<div class="wrap">
+
+<section class="hero">
+  <img id="photo" class="photo" alt="Madhava Vignesh S" width="112" height="112" decoding="async" hidden>
+  <span class="pill"><i class="dot"></i>Available immediately · open to relocation or remote work</span>
+  <h1><span class="g">Madhava Vignesh S</span></h1>
+  <p class="role">Entry-level Data Analyst · SQL · Python · Dashboards</p>
+  <p class="lead">Computer Science graduate (B.E., 2026) with hands-on projects in data analysis, SQL, Python, dashboards, NLP and web development. I clean and analyze real data, explain results clearly, and learn the tools a team uses.</p>
+  <a class="btn p" href="#projects">View projects</a>
+  <a class="btn" id="demo" hidden>Live dashboard demo</a>
+  <a class="btn" id="cv" hidden>Download CV</a>
+  <a class="btn" href="https://github.com/madhavavignesh04">GitHub</a>
+  <a class="btn" href="https://linkedin.com/in/madhavavignesh">LinkedIn</a>
+  <div class="stats">
+    <div class="stat"><b>99,441</b><span>real orders analyzed</span></div>
+    <div class="stat"><b>8</b><span>SQL queries: JOINs, CTEs, window functions</span></div>
+    <div class="stat"><b>1,500+</b><span>records collected and stored</span></div>
+    <div class="stat"><b>ICCET 2026</b><span>research paper presented</span></div>
+  </div>
+</section>
+
+<section id="roles" class="rv">
+  <h2><small>Fit</small>Roles I can step into</h2>
+  <p class="sub">My projects cross data, software and security. Select a role to see how my work maps to it.</p>
+  <div class="tabs">
+    <button class="tab on" data-p="p1">Data Analyst</button>
+    <button class="tab" data-p="p2">BI &amp; Reporting</button>
+    <button class="tab" data-p="p3">Python / Software</button>
+    <button class="tab" data-p="p4">IT &amp; Security</button>
+  </div>
+  <div class="card panel on" id="p1"><ul>
+    <li>Cleaned and analyzed 99,441 real orders with Pandas and documented every data-quality issue.</li>
+    <li>Wrote 8 SQL queries (JOINs, CTEs, window functions) to answer business questions.</li>
+    <li>Turned results into KPIs and plain-language findings.</li></ul></div>
+  <div class="card panel" id="p2"><ul>
+    <li>Built an interactive dashboard with 6 KPIs, 5 charts and year, state and category filters.</li>
+    <li>Defined each metric explicitly (what counts as revenue, a late order, a repeat customer).</li>
+    <li>Ready to apply the same approach in a team's BI tool, such as Power BI or Tableau.</li></ul></div>
+  <div class="card panel" id="p3"><ul>
+    <li>Built a Django web application with filtering, search and CSV export.</li>
+    <li>Wrote a recursive crawler in Python with error handling, retries and depth control.</li>
+    <li>Use Git and GitHub for version control and publishing.</li></ul></div>
+  <div class="card panel" id="p4"><ul>
+    <li>Final-year research on collecting and categorizing hidden-web content over the Tor network, presented at ICCET 2026.</li>
+    <li>Coursework in computer networks, operating systems and database management.</li>
+    <li>Careful with reliability, error handling and data storage.</li></ul></div>
+</section>
+
+<section id="projects" class="rv">
+  <h2><small>Work</small>Projects</h2>
+  <p class="sub">Two projects, each built end to end with real data and measured results.</p>
+
+  <div class="card">
+    <h3>E-Commerce Sales Analysis Dashboard</h3>
+    <div class="tags"><span>Python</span><span>Pandas</span><span>SQL</span><span>SQLite</span><span>Streamlit</span><span>Plotly</span></div>
+    <img id="shot" alt="Dashboard screenshot" hidden>
+    <h4>Overview</h4>
+    <p>A complete analysis of the public Olist Brazilian E-Commerce dataset (Kaggle, 2016–2018): 99,441 orders from a real online marketplace. I took the raw files through cleaning, a SQL database, analysis and an interactive dashboard, the same workflow an analyst follows on the job.</p>
+    <h4>Business questions</h4>
+    <ol><li>How is revenue changing month to month?</li><li>Which product categories and regions drive revenue?</li><li>Does late delivery lower customer review scores?</li><li>How do customers pay, and how many come back?</li></ol>
+    <div id="findings" hidden><h4>Key findings</h4><ul id="findList"></ul></div>
+    <details open><summary>Step 1: The data</summary>
+      <p>Seven linked tables. Orders connect to the others through shared keys, which is why the analysis needs JOINs.</p>
+      <table><tr><th>Table</th><th>What it holds</th><th>Links via</th></tr>
+      <tr><td>orders</td><td>Order status and purchase, delivery and estimated dates</td><td>customer_id, order_id</td></tr>
+      <tr><td>order_items</td><td>Products in each order, price, freight</td><td>order_id, product_id</td></tr>
+      <tr><td>payments</td><td>Payment type and value</td><td>order_id</td></tr>
+      <tr><td>reviews</td><td>Customer review score</td><td>order_id</td></tr>
+      <tr><td>customers</td><td>Customer location (city, state)</td><td>customer_id</td></tr>
+      <tr><td>products + translation</td><td>Product category, translated to English</td><td>product_id</td></tr></table>
+    </details>
+    <details><summary>Step 2: Cleaning with Pandas</summary>
+      <p>Every issue is counted and fixed in code, and the raw files are never edited, so the whole process can be repeated. <span id="dq" hidden><b id="dqn"></b> issues were documented in a data-quality report.</span></p>
+      <ul><li>Removed duplicate orders, items and payments; parsed all date columns.</li>
+      <li>Found orders marked “delivered” with no delivery date, and orders delivered before they were purchased (impossible, so set to missing).</li>
+      <li>Some orders had several reviews; kept only the latest so no order is counted twice.</li>
+      <li>Handled missing product categories (labelled “unknown”) and translated category names from Portuguese to English.</li>
+      <li>Created new fields: order month, delivery days, delay versus the estimate, and a late flag.</li></ul>
+    </details>
+    <details><summary>Step 3: SQL analysis (8 queries)</summary>
+      <p>Clean tables are stored in SQLite with indexes. Definitions used throughout: only delivered orders count; revenue is item price excluding freight; late means delivered after the estimated date.</p>
+      <table><tr><th>Query</th><th>Question answered</th><th>Techniques</th></tr>
+      <tr><td>1</td><td>Monthly revenue and growth</td><td>CTE, LAG()</td></tr>
+      <tr><td>2</td><td>Top categories and share of revenue</td><td>JOINs, SUM() OVER, RANK()</td></tr>
+      <tr><td>3</td><td>Late delivery vs review score</td><td>CTE, CASE</td></tr>
+      <tr><td>4</td><td>Payment method mix</td><td>JOIN, window share</td></tr>
+      <tr><td>5</td><td>Revenue by state</td><td>3-table JOIN, RANK()</td></tr>
+      <tr><td>6</td><td>Repeat customer rate</td><td>CTE, conditional aggregation</td></tr>
+      <tr><td>7</td><td>Running revenue within each year</td><td>SUM() OVER (PARTITION BY)</td></tr>
+      <tr><td>8</td><td>Top 3 categories per year</td><td>Two CTEs, RANK() OVER (PARTITION BY)</td></tr></table>
+<pre>-- Month-over-month revenue growth
+WITH monthly AS (
+  SELECT o.order_month, ROUND(SUM(i.price), 2) AS revenue
+  FROM orders o
+  JOIN order_items i ON i.order_id = o.order_id
+  WHERE o.order_status = 'delivered'
+  GROUP BY o.order_month
+)
+SELECT order_month, revenue,
+       ROUND(100.0 * (revenue - LAG(revenue) OVER (ORDER BY order_month))
+             / LAG(revenue) OVER (ORDER BY order_month), 1) AS mom_growth_pct
+FROM monthly ORDER BY order_month;</pre>
+    </details>
+    <details><summary>Step 4: Interactive dashboard</summary>
+      <p>Built with Streamlit and Plotly. <b>KPIs:</b> revenue, orders, average order value, average review score, late-delivery rate, average delivery days. <b>Charts:</b> monthly revenue, top categories, top states, payment types, review score for late vs on-time orders. <b>Filters:</b> year, state and category, which update every number and chart.</p>
+    </details>
+    <details><summary>Lessons and limitations</summary>
+      <p><b>Definitions matter.</b> The customer_id changes with every order, so I used customer_unique_id to identify real people. With the wrong field, repeat customers would have looked like zero. <b>Limits:</b> the data ends in 2018 and has no cost data, so the analysis describes what happened but cannot prove why or measure profit. <b>Next:</b> seller performance and a monthly revenue forecast.</p>
+    </details>
+    <p><a id="repo1" class="btn" hidden>View code on GitHub</a></p>
+  </div>
+
+  <div class="card">
+    <h3>Dark Web Intelligence Framework</h3>
+    <div class="tags"><span>Python</span><span>Django</span><span>Tor</span><span>SQLite</span><span>NLP</span><span>JavaScript</span></div>
+    <h4>Overview</h4>
+    <p>My final-year research project, presented at the 14th International Conference on Contemporary Engineering and Technology (ICCET 2026). Hidden-web content is hard to collect and organize, which slows cybersecurity research. The framework collects text from .onion pages through the Tor network, stores it in a structured database, and lets a researcher search and filter it for relevant content. Its research aim is entity-centric NLP categorization and profiling of suspicious content.</p>
+    <p id="role2" hidden></p>
+    <details open><summary>How the system works</summary>
+      <div class="flow"><span>Seed URLs</span><i>→</i><span>Tor crawler</span><i>→</i><span>Text extraction</span><i>→</i><span>Keyword filtering</span><i>→</i><span>SQLite storage</span><i>→</i><span>Django dashboard</span><i>→</i><span>CSV / text export</span></div>
+      <ul><li><b>Crawler:</b> recursive crawling from seed URLs with visited-URL tracking to avoid repeats, depth control to limit how far it follows links, and error handling with retries.</li>
+      <li><b>Processing:</b> HTML is parsed into clean text and structured fields.</li>
+      <li><b>Filtering:</b> keyword-based filtering identifies relevant pages.</li>
+      <li><b>Storage:</b> URLs, extracted text and timestamps are saved in SQLite.</li>
+      <li><b>Dashboard:</b> a Django interface for crawl control, search and filtering, data viewing and visualization.</li></ul>
+    </details>
+    <details><summary>Measured results</summary>
+      <table><tr><th>Measure</th><th>Result</th></tr>
+      <tr><td>Records stored</td><td>1,500+</td></tr>
+      <tr><td>Average insert / retrieval time</td><td>0.02 s / 0.01 s</td></tr>
+      <tr><td>Keyword match accuracy</td><td>92% (“hacking”), 89% (“data leak”), 87% (“malware”)</td></tr>
+      <tr><td>Successful page retrieval</td><td>93% (7% error rate, 2 average retries)</td></tr></table>
+    </details>
+    <details><summary>What I learned</summary>
+      <p>Reliable data pipelines plan for failure: retries, error handling and measurement matter as much as the normal path. I also learned to test my own system with numbers instead of only describing it.</p>
+    </details>
+    <p><a id="repo2" class="btn" hidden>View code on GitHub</a></p>
+  </div>
+</section>
+
+<section id="adapt" class="rv">
+  <h2><small>Approach</small>How I adapt to a team</h2>
+  <p class="sub">Every company uses a different stack. This is how I become productive quickly.</p>
+  <div class="grid">
+    <div class="box"><b>1. Understand the need</b><br>Start from the problem the team is solving and the tools it already uses.</div>
+    <div class="box"><b>2. Map what I know</b><br>Connect my SQL, Python and dashboard skills to the role's daily tasks.</div>
+    <div class="box"><b>3. Close the gaps</b><br>Learn missing tools by building something small and real.</div>
+    <div class="box"><b>4. Deliver and explain</b><br>Document definitions and explain results in plain language.</div>
+  </div>
+</section>
+
+<section id="skills" class="rv">
+  <h2><small>Toolkit</small>Skills</h2>
+  <div class="grid">
+    <div class="box"><b>Data &amp; Analytics</b><br>SQL, Excel, Data Analysis, Data Cleaning, Data Visualization</div>
+    <div class="box"><b>Programming</b><br>Python (Pandas), R, Java, JavaScript</div>
+    <div class="box"><b>Databases</b><br>SQLite; JOINs, CTEs, window functions</div>
+    <div class="box"><b>Dashboards &amp; Web</b><br>Streamlit, Plotly, Django, HTML, CSS</div>
+    <div class="box"><b>NLP</b><br>Natural Language Processing, keyword filtering</div>
+    <div class="box"><b>Tools</b><br>Git, GitHub, VS Code</div>
+  </div>
+</section>
+
+<section id="education" class="rv">
+  <h2><small>Background</small>Education</h2>
+  <div class="card">
+    <b>B.E. in Computer Science and Engineering</b><br>Sathyabama Institute of Science and Technology, Chennai · 2022–2026 · CGPA 6.88<br>
+    <span style="color:var(--muted)">Coursework: Data Structures, Database Management Systems, Computer Networks, Operating Systems</span>
+    <h4>Publication</h4>
+    <p>“Dark Web Intelligence Framework: A Tor-Based Recursive Crawler with Entity-Centric NLP Categorization and Suspicious Content Profiling”, ICCET 2026, Chennai.</p>
+    <h4>Certifications</h4>
+    <ul><li>Python Mega Course: Build 20 Real-World Apps and AI Agents, Udemy (Oct 2026) · <a href="https://ude.my/UC-2b3ad607-a57d-42f1-b8ad-0dc7feee0485" rel="noopener">Verify</a></li>
+    <li>Java Training, Besant Technologies, Chennai (May 2025) · Certificate ID BDZ123256</li>
+    <li>Data Visualization with R, IBM Developer Skills Network (May 2025) · <a href="https://courses.cognitiveclass.ai/certificates/1ceb00007ff7492f996f7c87c3c8a4b6" rel="noopener">Verify</a></li>
+    <li>Machine Learning: Dimensionality Reduction, IBM Developer Skills Network (Apr 2025) · <a href="https://courses.cognitiveclass.ai/certificates/b793315e23da436e9ebedbfbc2f14969" rel="noopener">Verify</a></li></ul>
+    <h4>Languages</h4><p>English, Tamil</p>
+  </div>
+</section>
+
+<section id="contact" class="rv">
+  <h2><small>Contact</small>Let's talk</h2>
+  <div class="card">
+    <p>I'm looking for my first full-time role in data, software or IT. I'm available immediately and happy to relocate or work remotely.</p>
+    <a class="btn p" id="mail"></a>
+    <a class="btn" href="https://linkedin.com/in/madhavavignesh">LinkedIn</a>
+    <a class="btn" href="https://github.com/madhavavignesh04">GitHub</a>
+    <p style="color:var(--muted);margin-top:14px"><a id="phone"></a> · Chennai, India</p>
+  </div>
+</section>
+</div>
+<footer>© 2026 Madhava Vignesh S</footer>
+<script>
+/* ===== EDIT THIS BLOCK ONLY. Anything left empty ("" or []) is hidden automatically. ===== */
+const CONFIG = {
+  email: "madhava.vigneshs@gmail.com",     // check this is correct
+  phone: "+91 9787898755",
+  liveDemo: "",          // deployed Streamlit link (Streamlit Community Cloud is free)
+  cv: "",                // e.g. "Madhava_Vignesh_CV.pdf" (file placed next to index.html)
+  photo: "photo.png",     // headshot file placed next to index.html
+  screenshot: "",        // e.g. "screenshots/dashboard.png"
+  repoOlist: "https://github.com/madhavavignesh04/E-commerce-Sales-Data-Analysis-Dashboard-",   // Olist GitHub repo
+  repoDarkWeb: "https://github.com/madhavavignesh04/DarkWebIntelligenceFramework",   // dark web project repo
+  dataQualityIssues: "", // e.g. "14" (total from data_quality_report.md)
+  findings: [            // 3 or 4 real results from your outputs/ files, e.g. "Late orders averaged 2.5 stars vs 4.2 for on-time orders"
+  ],
+  myRole: ""             // e.g. "Sole developer: designed the crawler, database and dashboard"
+};
+/* ===== END OF EDIT BLOCK ===== */
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function show(el){el.hidden=false}
+  var m=$('mail');m.textContent=CONFIG.email;m.href='mailto:'+CONFIG.email;
+  var ph=$('phone');ph.textContent=CONFIG.phone;ph.href='tel:'+CONFIG.phone.replace(/[^+\d]/g,'');
+  if(CONFIG.liveDemo){var ld=$('demo');ld.href=CONFIG.liveDemo;show(ld)}
+  if(CONFIG.cv){var cv=$('cv');cv.href=CONFIG.cv;show(cv)}
+  if(CONFIG.photo){var p=$('photo');p.onload=function(){show(p)};p.src=CONFIG.photo}
+  if(CONFIG.screenshot){var sh=$('shot');sh.onload=function(){show(sh)};sh.src=CONFIG.screenshot}
+  if(CONFIG.repoOlist){var r1=$('repo1');r1.href=CONFIG.repoOlist;show(r1)}
+  if(CONFIG.repoDarkWeb){var r2=$('repo2');r2.href=CONFIG.repoDarkWeb;show(r2)}
+  if(CONFIG.dataQualityIssues){$('dqn').textContent=CONFIG.dataQualityIssues;show($('dq'))}
+  if(CONFIG.myRole){var ro=$('role2');ro.innerHTML='<b>My role:</b> ';ro.appendChild(document.createTextNode(CONFIG.myRole));show(ro)}
+  if(CONFIG.findings&&CONFIG.findings.length){var ul=$('findList');CONFIG.findings.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});show($('findings'))}
+})();
+(function(){var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=[].slice.call(document.querySelectorAll('.panel'));
+tabs[0].parentNode.setAttribute('role','tablist');
+function sel(t,f){tabs.forEach(function(x){var on=x===t;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});panels.forEach(function(p){p.classList.toggle('on',p.id===t.dataset.p)});if(f)t.focus()}
+tabs.forEach(function(t,i){t.setAttribute('role','tab');t.setAttribute('aria-controls',t.dataset.p);t.id='tab-'+t.dataset.p;var p=document.getElementById(t.dataset.p);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',t.id);
+t.addEventListener('click',function(){sel(t)});
+t.addEventListener('keydown',function(e){var k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();sel(tabs[(i+k+tabs.length)%tabs.length],1)}})});
+sel(tabs[0])})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.05});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
