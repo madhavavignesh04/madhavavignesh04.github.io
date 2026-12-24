@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Madhava Vignesh S, Data Analyst</title><meta name="description" content="A Data Analyst portfolio by Madhava Vignesh S: SQL, Python and BI projects, case studies, research and certificates."><meta property="og:title" content="Madhava Vignesh S, Data Analyst"><meta property="og:description" content="A Data Analyst portfolio by Madhava Vignesh S: SQL, Python and BI projects, case studies, research and certificates."><meta property="og:type" content="website">
+<meta name="claude:search" content="Portfolio website of Madhava Vignesh, an entry-level data analyst. It presents projects, internship, research, skills and certificates, with contact links, with a dark gridded header, colourful cards and aubergine and lime colours with a small review-score bar chart.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3edf5;--card:#fde9f2;--ink:#14213d;--mute:#475569;--line:#e0d0e5;--acc:#5c1d66;--a2:#8fbf12;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#160619;--card:#270d2c;--ink:#f7ecf9;--mute:#c9acd0;--line:#4b2253;--acc:#c9f24d;--on:#172000}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#160619;--card:#270d2c;--ink:#f7ecf9;--mute:#c9acd0;--line:#4b2253;--acc:#c9f24d;--on:#172000}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3{line-height:1.15}h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800}h2{font-size:2rem;font-weight:800;margin-bottom:28px}h2::after{content:"";display:block;width:64px;height:6px;border-radius:6px;margin-top:10px;background:linear-gradient(90deg,var(--acc),var(--a2))}h3{font-size:1.25rem}
+a{color:var(--acc)}p+p{margin-top:12px}ul{padding-left:20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);box-shadow:0 4px 20px #0002;display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:10px max(12px,calc(50% - 540px))}
+nav a,nav button{font:inherit;color:var(--ink);background:none;border:0;border-radius:99px;padding:6px 12px;text-decoration:none;cursor:pointer}nav a.on{background:var(--acc);color:var(--on)}nav button{margin-left:auto}
+header{background:radial-gradient(circle at 80% 20%,#8fbf1266,transparent 45%),radial-gradient(circle at 10% 90%,#7d2a86aa,transparent 50%),#2e0835;color:#fff;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:88px max(20px,calc(50% - 540px));position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-48px 0 0;background:linear-gradient(#fff1 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#fff1 1px,transparent 1px) 0 0/48px 48px;animation:drift 8s linear infinite}@keyframes drift{to{transform:translateY(48px)}}
+header>*{position:relative}header .mute,header figcaption{color:#ecd9f0}.lead{font-size:1.3rem;margin:20px 0 28px}
+figure{background:#ffffff17;border:1px solid #ffffff33;border-radius:20px;padding:26px;backdrop-filter:blur(8px)}
+.bar{margin:14px 0}.bar i{display:block;height:24px;border-radius:8px;width:85.8%;background:linear-gradient(90deg,#c9f24d,#8fbf12);animation:grow 1.4s ease-out}.bar.late i{width:51.4%;background:linear-gradient(90deg,#ff6f91,#ffa07a)}@keyframes grow{from{width:0}}
+section{max-width:1120px;margin:auto;padding:64px 20px}.mute{color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}.btns a[hidden]{display:none}.btns a,.btn,.links a{display:inline-block;border:2px solid var(--acc);border-radius:12px;padding:8px 18px;color:var(--acc);font-weight:600;text-decoration:none;cursor:pointer;transition:transform .2s}
+header .btns a{color:#fff;border-color:#fff8}.btns a:first-child,.btn:hover,.links a:hover,header .btns a:hover{background:var(--acc);border-color:var(--acc);color:var(--on)}.btns a:hover,.btn:hover,.links a:hover{transform:translateY(-3px)}.btn{margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}.stats div{background:linear-gradient(135deg,#5c1d66,#2e0835);color:#fff;border-radius:18px;padding:22px}.num{display:block;font-size:2.5rem;font-weight:800}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px}.proj article{background:var(--card);border-radius:20px;border-top:8px solid var(--acc);padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px #0f16311a;transition:transform .2s}.proj article:hover{transform:translateY(-5px)}.proj article:nth-child(even){border-top-color:var(--a2)}.proj img{width:100%;border-radius:12px;border:1px solid var(--line)}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}summary{cursor:pointer;font-weight:600}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px;background:var(--card);border-radius:16px;padding:22px;margin-bottom:14px;border-left:6px solid var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 14px;font-weight:600}
+@media(max-width:800px){header{grid-template-columns:minmax(0,1fr);padding-top:48px}.row{grid-template-columns:1fr;gap:8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.con a{color:#c9f24d}.con{background:#000000a6;border:1px solid #ffffff40;border-radius:16px;padding:22px;font-family:"JetBrains Mono",monospace;font-size:14px;color:#fff;min-width:0;box-shadow:0 24px 60px #0008}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.qs button{font:inherit;color:#fff;background:none;border:1px solid #fff6;border-radius:8px;padding:6px 10px;cursor:pointer;text-align:left}.qs button[aria-pressed=true],.qs button:hover{background:#c9f24d;color:#172000;border-color:#c9f24d}
+#qsql{white-space:pre-wrap;color:#c9f24d;min-height:5.2em;margin:8px 0}#res{min-height:190px}#res table{width:100%;border-collapse:collapse}#res td,#res th{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid #fff3;vertical-align:top}#res i{display:block;height:8px;border-radius:4px;background:#c9f24d;margin-top:4px}
+.proj h4{margin-bottom:-10px;color:var(--acc)}.none{padding:8px 0;color:var(--mute)}
+.zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}.zoom img,.prev img{display:block;width:100%;border-radius:10px}.certs .zoom img,.prev img{height:190px;object-fit:contain;background:#fde9f2}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}.certs article{background:var(--card);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.time{list-style:none;padding:0;border-left:3px solid var(--acc)}.time>li{position:relative;padding:0 0 32px 26px}.time>li::before{content:"";position:absolute;left:-9px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--acc)}.time h3{margin:2px 0}
+dialog{margin:auto;padding:12px;border:0;border-radius:12px;background:var(--card);color:var(--ink);width:min(1100px,96vw);max-height:92vh}dialog::backdrop{background:#000c}dialog img{width:100%}dialog button{font:inherit;padding:6px 16px;margin-bottom:8px;cursor:pointer}
+header>*,.proj article,.certs article,.row>*{min-width:0;overflow-wrap:anywhere}img{max-width:100%}
+@media(max-width:600px){section{padding:40px 14px}header{padding:36px 14px}h1{font-size:2.6rem}.proj,.stats{grid-template-columns:minmax(0,1fr)}.proj article{padding:18px}.con{padding:14px;font-size:12.5px}}
+body{font-size:18px}.mute,figcaption{font-size:1rem}.chips span{font-size:1rem}
+.con,#res{font-size:15px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.kpi div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}.kpi b{display:block;font-size:1.45rem;line-height:1.2;color:var(--acc)}.kpi span{display:block;font-size:.9rem;line-height:1.35}
+.proj .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding-top:8px}
+.proj .links a,.proj .none{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;border:2px solid var(--acc);font-weight:800;text-align:center}
+.proj .links a:first-child{background:var(--acc);color:var(--on)}.proj .links a:last-child{background:transparent;color:var(--acc)}.proj .links a:last-child:hover{background:var(--acc);color:var(--on)}.proj .none{border-style:dashed;border-color:var(--line)}
+.group{margin:0 0 18px;font-size:1.3rem}ol+.group{margin-top:20px}.time>li{padding-bottom:22px}.time h3{font-size:1.35rem;margin:10px 0 2px}.org{font-weight:800;color:var(--acc)}.date{display:inline-block;background:var(--acc);color:var(--on);border-radius:99px;padding:2px 14px;font-weight:600;font-size:.95rem}.time ul{margin-top:8px}
+@media(max-width:600px){.kpi{grid-template-columns:1fr}.kpi div{display:flex;gap:12px;align-items:center}.kpi b{min-width:84px}.con,#res{font-size:14px}nav a,nav button{padding:10px 12px}}
+.avail{display:inline-block;border:1px solid #c9f24d;border-radius:99px;padding:4px 14px;margin-bottom:14px;font-weight:600}
+.proj .zoom img{aspect-ratio:16/10;object-fit:cover;object-position:top}.proj .case h4{margin:18px 0 4px}
+.tw{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.box{background:var(--card);border-radius:14px;padding:16px;margin-top:12px;min-width:0}pre{overflow-x:auto;background:#160619;color:#c9f24d;padding:14px;border-radius:10px;margin-top:10px;font-size:14px}
+.form{display:grid;gap:12px;max-width:520px;margin-top:20px}.form input,.form textarea{display:block;width:100%;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--a2);outline-offset:2px}footer{text-align:center;padding:28px 20px;border-top:1px solid var(--line)}
+pre{background:#fff1f7;color:#0b5cad;border:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) pre{background:#160619;color:#c9f24d;border:0}}
+:root[data-theme=dark] pre{background:#160619;color:#c9f24d;border:0}
+.con #qsql{background:transparent!important;color:#c9f24d!important;border:0!important;padding:0;overflow-x:visible}
+h2::after{display:none}header::before{animation:none}.stats+p{margin-top:16px}
+a[href^=tel]{white-space:nowrap}#contact .btns+p{margin-top:20px}
+.proj{grid-template-columns:minmax(0,1fr)}.proj .zoom img{aspect-ratio:auto;object-fit:contain;height:auto;border:1px solid var(--line)}.cap{color:var(--mute);font-size:.95rem;margin-top:-6px}.proj .case{columns:2 340px;column-gap:40px}.proj .case h4{break-after:avoid}.proj .case ul,.proj .case p{break-inside:avoid}#fs{min-height:1.5em;font-weight:600}
+.proj p,.proj li{font-size:1.06rem;line-height:1.75}.proj h3{font-size:1.55rem}.proj h4{font-size:1.05rem;letter-spacing:.02em;margin-bottom:-6px}.proj .kpi span{font-size:1rem}.proj .kpi b{font-size:1.6rem}.proj article{padding:32px;gap:18px}.proj .mute{color:var(--ink);opacity:.8}
+.qx{border-top:1px solid var(--line);padding-top:16px}.qx pre{font-size:14px;line-height:1.55;max-width:100%}.qx table{font-size:.95rem}.qx .tw{margin-top:4px}
+@media(max-width:600px){.proj article{padding:20px}.proj h3{font-size:1.35rem}}
+header .btns a:first-child{background:#c9f24d;border-color:#c9f24d;color:#172000}header .btns a:first-child:hover{background:#fff;border-color:#fff;color:#172000}
+.con table,.con th,.con td{border-color:#ffffff40}
+.form{display:flex;flex-wrap:wrap;gap:12px;max-width:560px}.form label{flex:1 1 100%}.form .btn{margin-top:0}#fs{flex:1 1 100%}
+#sm{font:inherit;font-weight:600;background:var(--acc);color:var(--on);padding:8px 20px}#sm:hover{filter:brightness(1.15)}
+.qx pre{white-space:pre-wrap;overflow-wrap:anywhere}.qx .mute{margin-bottom:10px}
+button.copy{background:transparent}
+.done{display:inline-block;margin-left:8px;border:1px solid var(--acc);color:var(--acc);border-radius:99px;padding:2px 12px;font-weight:600;font-size:.95rem}.cbox{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:14px}.cbox p+p{margin:0}.time .chips{margin:12px 0}
+.impact{background:var(--bg);border-left:5px solid var(--a2);border-radius:10px;padding:12px 16px;font-weight:400}.proj .sub{grid-column:1/-1}
+
+:root{--mute:#3b4556}
+:root[data-theme=dark]{--mute:#dcc6e0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--mute:#dcc6e0}}
+p,li{overflow-wrap:anywhere}li+li{margin-top:6px}header>*,article{min-width:0}
+.case h4{margin:18px 0 6px}.case details{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.case summary{cursor:pointer;font-weight:700;color:var(--acc);padding:6px 0}
+header .btns a.cv,header .btns a.gh{font-weight:800;padding:12px 22px;border-color:transparent}
+header .btns a.cv{background:#c9f24d;color:#172000}header .btns a.gh{background:#fff;color:#2e0835}
+@media(max-width:760px){body{font-size:16px}header{grid-template-columns:minmax(0,1fr);padding:40px 18px;gap:28px}section{padding:44px 18px}h2{font-size:1.65rem}
+header .btns{display:grid;grid-template-columns:1fr 1fr}header .btns a{text-align:center;padding:12px 8px}header .btns a[hidden]{display:none}figure,.con{padding:18px}pre,.tw{max-width:100%;overflow-x:auto}}
+nav a.cv{background:#c9f24d;color:#172000;font-weight:800}.reach{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}.reach a{color:#fff;font-weight:600;padding:8px 0;overflow-wrap:anywhere}
+</style></head><body>
+<nav><a href="#" class="cv" role="button">Resume ↓</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#sql">SQL</a><a href="#cleaning">Cleaning</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button type="button" id="mode">Light / dark</button></nav>
+<header>
+<div><h1>Madhava Vignesh S</h1>
+<p class="lead">I’m a data analyst and 2026 Computer Science graduate from Chennai. I turn raw data into dashboards and clear answers.</p>
+<div class="btns"><a href="#" class="cv" role="button">Download Resume</a><a class="gh" href="https://github.com/madhavavignesh04" target="_blank" rel="noopener">GitHub</a><a href="#projects">View Projects</a><a href="https://linkedin.com/in/madhavavignesh" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Contact me</a></div>
+<p class="reach"><a href="mailto:mdhvvgnsh04@gmail.com">mdhvvgnsh04@gmail.com</a><a href="tel:+919787898755">+91 97878 98755</a></p><p class="mute" style="margin-top:18px">Available immediately. Open to relocation and remote work.</p></div>
+<div class="con"><h3>Query my portfolio</h3><p>Pick a question to run it.</p><div class="qs"><button type="button" aria-pressed="true">Does late delivery matter?</button><button type="button">What has he built?</button><button type="button">What can he use?</button><button type="button">Can he start now?</button></div><pre id="qsql"></pre><div id="res" aria-live="polite"></div></div>
+</header>
+
+<section id="impact"><h2>Analytics impact</h2><div class="stats"><div><span class="num" data-n="3">3</span>analytics projects, plus 1 academic</div><div><span class="num" data-n="99441">99,441</span>raw e-commerce orders cleaned</div><div><span class="num" data-n="8">8</span>analysis and BI tools</div><div><span class="num" data-n="1">1</span>research presentation</div><div><span class="num" data-n="1">1</span>internship</div></div><p class="mute">Tools counted: SQL, Python, Pandas, Excel, Power BI, Tableau, Streamlit, Plotly.</p></section>
+<section id="about"><h2>About me</h2>
+<p>I like the point where a table of numbers starts answering a real question.</p>
+<p>I’m a B.E. Computer Science and Engineering graduate (Sathyabama Institute of Science and Technology, 2026) building a career in data analytics. I work with SQL, Python and Pandas, Excel, Power BI and Tableau.</p>
+<p>My projects cover job-market data, e-commerce orders, retail sales and a security research tool. In my e-commerce analysis, late deliveries showed up clearly in lower customer reviews.</p>
+<p>I also completed a Data Science &amp; Data Analytics internship at AENEXZ (July to October 2026) and presented my final-year research at ICCET 2026 in Chennai.</p>
+<p><strong>Clean the data, ask a clear question, then show the answer.</strong></p><h3 style="margin-top:28px">At a glance</h3><ul><li>Credo Systemz Full-Stack Development, October 2024 (ID CSZ2024602)</li><li>Data Science &amp; Data Analytics Intern, AENEXZ Tech Private Limited, Jul to Oct 2026 (ID AENEINT-261315)</li><li>Based in Chennai, Tamil Nadu</li><li>Available immediately, open to relocation and remote work</li><li>Languages: English and Tamil</li></ul><h3 style="margin-top:28px">How I work</h3><ul><li>Check data quality first</li><li>Query before concluding</li><li>Make results explorable</li></ul>
+
+</section>
+
+<section id="strengths"><h2>What I can do</h2><div class="row"><h3>Clean data</h3><p>Find and fix duplicates, missing values and other quality issues with Pandas.</p></div><div class="row"><h3>Query data</h3><p>Answer business questions in SQL using JOINs, CTEs and window functions.</p></div><div class="row"><h3>Show results</h3><p>Build interactive dashboards in Streamlit and Tableau, with KPIs and filters.</p></div></section>
+
+<section id="projects"><h2>Projects</h2><div class="proj">
+<article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/market-overview-screen-of-the-job-market-tracker.jpg" alt="Market overview screen of the job market tracker dashboard"></button><p class="cap">Market overview: postings, companies and demand by city and role. Tap to enlarge.</p><h3>India Data &amp; Analytics Job Market Tracker</h3><p class="impact"><strong>Business impact:</strong> Helps job seekers focus on the skills employers ask for: SQL appeared in the most postings (40 of 248), ahead of Python (29) and Excel (25).</p><div class="kpi"><div><b>248</b><span>job postings analysed</span></div><div><b>178</b><span>hiring companies</span></div><div><b>33.1%</b><span>postings with skills detected</span></div></div><div class="case"><h4>Business problem</h4><p>Job seekers can’t easily see which analytics skills, cities and companies are in demand, so it’s hard to know what to learn or where to apply.</p><h4>Tools used</h4><p>Python and Pandas to collect and clean Adzuna API data, PostgreSQL for skill analysis, Streamlit and Plotly for the dashboard.</p><h4>Outcomes</h4><ul><li>Analysed 248 postings from 178 companies in five Indian cities.</li><li>SQL appeared in 40 postings, Python in 29 and Excel in 25.</li><li>Built a dashboard with job search and city, salary and skill views.</li></ul><details><summary>Method, data and recommendations</summary><h4>Dataset</h4><p>248 job postings from the Adzuna API.</p><h4>Data cleaning</h4><p>Postings cleaned with Pandas; skills extracted from description text.</p><h4>Analysis method</h4><p>Skill extraction from description text, then SQL aggregation in PostgreSQL, shown in a Streamlit dashboard with job search and city comparison.</p><h4>Suggested recommendations</h4><ul><li>Prioritise SQL, then Python and Excel, when preparing for these roles.</li><li>Confirm skill demand against full job descriptions, since detection covered only part of the postings.</li></ul></div><div class="qx"><h4>Practical query: which skills appear most often?</h4><p class="mute">Query written for this page and run on data/job_skills.csv from the project repository.</p><pre>SELECT skill, COUNT(DISTINCT job_id) AS postings
+FROM job_skills
+GROUP BY skill
+ORDER BY postings DESC
+LIMIT 6;</pre><p><strong>Output</strong></p><div class="tw"><table><tr><th>skill</th><th>postings</th></tr><tr><td>SQL</td><td>40</td></tr><tr><td>Python</td><td>29</td></tr><tr><td>Excel</td><td>25</td></tr><tr><td>Power BI</td><td>17</td></tr><tr><td>Statistics</td><td>11</td></tr><tr><td>Machine Learning</td><td>11</td></tr></table></div></details></div><p class="links"><a href="https://india-data-analytics-job-market-tracker.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/madhavavignesh04/india-data-analytics-job-market-tracker" target="_blank" rel="noopener">GitHub</a></p></article>
+<article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/e-commerce-dashboard-with-kpis-monthly-revenue-a.jpg" alt="E-commerce dashboard with KPIs, monthly revenue and top categories"></button><p class="cap">Dashboard: six KPIs, monthly revenue and top categories, with year, state and category filters. Tap to enlarge.</p><h3>E-commerce Sales Analytics Dashboard</h3><p class="impact"><strong>Business impact:</strong> Shows that late delivery goes with much lower satisfaction (2.55 vs 4.29 stars), and that revenue is concentrated: São Paulo (SP) brings 38.3% of revenue and only 3.0% of customers buy again.</p><div class="kpi"><div><b>1.74</b><span>star drop when orders are late</span></div><div><b>25.9%</b><span>revenue from the top 3 categories</span></div><div><b>8.0%</b><span>delivered orders that were late</span></div></div><div class="case"><h4>Business problem</h4><p>An online marketplace needs to know whether late delivery hurts customer reviews and which categories drive revenue.</p><h4>Tools used</h4><p>Python and Pandas for cleaning, SQL on SQLite for analysis, Streamlit and Plotly for the dashboard.</p><h4>Outcomes</h4><ul><li>Late orders averaged 2.55 review stars against 4.29 for on-time orders.</li><li>The top 3 categories drove 25.9% of revenue.</li><li>Built a dashboard with 6 KPIs and year, state and category filters.</li></ul><details><summary>Method, data and recommendations</summary><h4>Dataset</h4><p>Olist Brazilian E-Commerce public dataset, 2016 to 2018.</p><h4>Data cleaning</h4><p>Parsed dates, removed duplicate orders, items, payments and reviews, flagged late deliveries and filled missing categories.</p><h4>Analysis method</h4><p>8 SQL queries using JOINs, CTEs and window functions, then a Streamlit dashboard with year, state and category filters.</p><h4>Suggested recommendations</h4><ul><li>Monitor late deliveries and investigate where they cluster.</li><li>Protect stock and service levels in the top 3 revenue categories.</li></ul></div><div class="qx"><h4>Practical query: does late delivery hurt reviews?</h4><p class="mute">Real query and output from the project repository (low review means 2 stars or fewer).</p><pre>WITH delivered AS (
+    SELECT o.order_id, o.is_late, r.review_score
+    FROM orders o
+    JOIN reviews r ON r.order_id = o.order_id
+    WHERE o.order_status = &#x27;delivered&#x27; AND o.is_late IS NOT NULL
+)
+SELECT CASE WHEN is_late = 1 THEN &#x27;Late&#x27; ELSE &#x27;On time&#x27; END AS delivery,
+       COUNT(*)                                             AS orders,
+       ROUND(AVG(review_score), 2)                          AS avg_review_score,
+       ROUND(100.0 * SUM(CASE WHEN review_score &lt;= 2 THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct_low_reviews
+FROM delivered
+GROUP BY is_late
+ORDER BY is_late</pre><p><strong>Output</strong></p><div class="tw"><table><tr><th>delivery</th><th>orders</th><th>avg_review_score</th><th>pct_low_reviews</th></tr><tr><td>On time</td><td>88224</td><td>4.29</td><td>9.2</td></tr><tr><td>Late</td><td>7600</td><td>2.55</td><td>54.5</td></tr></table></div></div><div class="qx"><h4>Practical query: which categories earn the most?</h4><p class="mute">Real query from the repository; the first five of ten output rows are shown.</p><pre>WITH cat AS (
+    SELECT COALESCE(p.category_english, &#x27;unknown&#x27;) AS category,
+           SUM(i.price)                            AS revenue,
+           COUNT(DISTINCT o.order_id)              AS orders
+    FROM orders o
+    JOIN order_items i   ON i.order_id = o.order_id
+    LEFT JOIN products p ON p.product_id = i.product_id
+    WHERE o.order_status = &#x27;delivered&#x27;
+    GROUP BY category
+)
+SELECT RANK() OVER (ORDER BY revenue DESC)                                    AS rank,
+       category,
+       ROUND(revenue, 2)                                                      AS revenue,
+       orders,
+       ROUND(100.0 * revenue / SUM(revenue) OVER (), 1)                       AS share_pct,
+       ROUND(100.0 * SUM(revenue) OVER (ORDER BY revenue DESC)
+             / SUM(revenue) OVER (), 1)                                       AS cumulative_share_pct
+FROM cat
+ORDER BY revenue DESC
+LIMIT 10</pre><p><strong>Output</strong></p><div class="tw"><table><tr><th>rank</th><th>category</th><th>revenue</th><th>orders</th><th>share_pct</th><th>cumulative_share_pct</th></tr><tr><td>1</td><td>health_beauty</td><td>1233131.72</td><td>8647</td><td>9.3</td><td>9.3</td></tr><tr><td>2</td><td>watches_gifts</td><td>1166176.98</td><td>5495</td><td>8.8</td><td>18.1</td></tr><tr><td>3</td><td>bed_bath_table</td><td>1023434.76</td><td>9272</td><td>7.7</td><td>25.9</td></tr><tr><td>4</td><td>sports_leisure</td><td>954852.55</td><td>7530</td><td>7.2</td><td>33.1</td></tr><tr><td>5</td><td>computers_accessories</td><td>888724.61</td><td>6530</td><td>6.7</td><td>39.8</td></tr></table></div></details></div><p class="links"><a href="https://zi29xajbekfcjvawojkw6b.streamlit.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/madhavavignesh04/E-commerce-Sales-Data-Analysis-Dashboard-" target="_blank" rel="noopener">GitHub</a></p></article>
+<article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/preview-of-the-gcc-retail-tableau-dashboard-with.jpg" alt="Executive overview of the GCC Hypermarket Analytics Streamlit dashboard"></button><p class="cap">Streamlit dashboard: sales, profit, order and customer KPIs with monthly trend. Tap to enlarge.</p><h3>GCC Retail Sales Analytics</h3><p class="impact"><strong>Business impact:</strong> Gives managers one view of sales, profit, orders and customers across three countries.</p><div class="kpi"><div><b>16.9%</b><span>profit margin</span></div><div><b>$29.83</b><span>average sales per order</span></div><div><b>$5.05</b><span>average profit per order</span></div></div><div class="case"><h4>Business problem</h4><p>A retailer operating in Qatar, the UAE and Saudi Arabia needs one comparable view of sales and profit to judge performance.</p><h4>Tools used</h4><p>Tableau and Streamlit for dashboards, using USD-normalised sales and profit for cross-country comparison.</p><h4>Outcomes</h4><ul><li>Net sales of about USD 1.73 million at a 16.9% profit margin.</li><li>58,094 orders from 18,538 customers, averaging USD 29.83 per order.</li><li>Brought sales, product, branch and customer views together with filters.</li></ul><details><summary>Method, data and recommendations</summary><h4>Dataset</h4><p>GCC hypermarket sales for Qatar, UAE and Saudi Arabia, 2023–2025.</p><h4>Data cleaning</h4><p>Cleaning steps are not documented in the repository.</p><h4>Analysis method</h4><p>KPI cards, monthly trends and product, branch and customer views with filters.</p><h4>Suggested recommendations</h4><ul><li>Compare margin by branch and category to find where profit is weakest.</li><li>Review low-sales months before planning promotions.</li></ul></details></div><p class="links"><a href="https://6y4zotzshghprmojd7pycn.streamlit.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/madhavavignesh04/-GCC-Retail-Sales-Analytics" target="_blank" rel="noopener">GitHub</a></p></article>
+<h3 class="sub" style="margin-top:12px">Additional academic project</h3>
+<article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/dark-web-intelligence-framework-dashboard-with-c.jpg" alt="Dark Web Intelligence Framework dashboard with crawl controls, risk counts and security analytics"></button><p class="cap">Dashboard: crawl controls, risk counts and security analytics. Tap to enlarge.</p><h3>Dark Web Intelligence Framework <span class="done">Academic project</span></h3><p class="impact"><strong>Academic purpose:</strong> My final-year project and ICCET 2026 paper, showing crawling, NLP and risk profiling working together in one searchable dashboard.</p><div class="kpi"><div><b>1,500+</b><span>records stored</span></div><div><b>93%</b><span>pages retrieved successfully</span></div><div><b>87–92%</b><span>keyword match accuracy</span></div></div><div class="case"><h4>Business problem</h4><p>Authorised security researchers need to collect, search and prioritise large volumes of web content.</p><h4>Tools used</h4><p>Python crawler, SQLite storage, Django interface and NLP (spaCy, NLTK).</p><h4>Outcomes</h4><ul><li>Stored 1,500+ crawled records with keyword filtering and CSV export.</li><li>Combined entity extraction, categorisation and risk profiling in one pipeline.</li></ul><details><summary>Method, data and recommendations</summary><h4>Dataset</h4><p>Pages collected by the project crawler.</p><h4>Data cleaning</h4><p>Extracted page text and stored URLs, text and timestamps in SQLite.</p><h4>Analysis method</h4><p>Crawl, extract text, apply NLP, risk-profile, store in SQLite and explore in a Django dashboard with search, filters and CSV export.</p><h4>Suggested recommendations</h4><ul><li>Have an analyst review flagged pages before acting on them.</li><li>Test keyword matching on a wider set of terms.</li></ul></details></div><p class="links"><a href="https://darkweb-intelligence-framework.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/madhavavignesh04/DarkWebIntelligenceFramework" target="_blank" rel="noopener">GitHub</a></p></article>
+</div></section>
+
+<section id="experience"><h2>Experience and education</h2><h3 class="group">Work and training</h3><ol class="time"><li><p class="date">06 Jul to 12 Oct 2026</p><span class="done">✓ Completed</span><h3>Data Science &amp; Data Analytics Intern</h3><p class="org">AENEXZ Tech Private Limited</p><p class="mute">14-week internship. A separate July 2026 training programme has its own certificate.</p><h4 style="margin-top:14px">Responsibilities</h4><ul><li>Cleaned and prepared datasets with Python and Pandas to improve quality and consistency.</li><li>Applied exploratory data analysis (EDA) to understand patterns and trends.</li><li>Practised SQL and Excel for data summaries and reporting.</li></ul><h4 style="margin-top:14px">Skills acquired</h4><div class="chips"><span>Python</span><span>Pandas</span><span>SQL</span><span>Microsoft Excel</span><span>Data Cleaning</span><span>EDA</span><span>Data Analysis</span><span>Reporting</span></div><div class="cbox"><p><strong>Certification: Internship Certificate</strong><br><span class="mute">ID AENEINT-261315 · Issued 17 November 2026</span></p><p class="links"><a href="https://drive.google.com/file/d/17PcF3NwAxfvPZfERO7eILrg5dE4sdiId/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="Verify AENEXZ internship certificate">Verify Internship Certificate</a></p></div></li><li><p class="date">Jul to Oct 2024</p><h3>Full-Stack Development Trainee</h3><p class="org">Credo Systemz, Chennai</p><p class="mute">Certificate number: CSZ2024602</p><ul><li>Mini-projects with React, Spring Boot, Node.js and REST APIs</li><li>MySQL and MongoDB database design</li><li>Git, GitHub and Postman</li></ul></li></ol><h3 class="group">Education</h3><ol class="time"><li><p class="date">2022 to 2026</p><h3>B.E. Computer Science and Engineering</h3><p class="org">Sathyabama Institute of Science and Technology, Chennai. CGPA 7.00.</p><ul><li>Coursework: DBMS, Data Structures</li></ul></li></ol></section>
+
+<section id="research"><h2>Research</h2><div class="row"><p class="mute">ICCET 2026, Chennai</p><div><h3>Dark Web Intelligence Framework</h3><p>I presented this research at the 14th International Conference on Contemporary Engineering and Technology.</p><ul><li>A Python crawler stored 1,500+ records: URLs, extracted text and timestamps.</li><li>Keyword filtering reached 87 to 92% match accuracy on three test terms.</li><li>Page retrieval succeeded 93% of the time.</li></ul><h4>Overview</h4><p>A Tor-based recursive crawler with entity-centric NLP categorisation and suspicious content profiling.</p><h4>Technical contribution</h4><p>One pipeline joining crawling, NLP, risk profiling, storage and a searchable dashboard.</p><p><a href="#certificates">See the presentation certificate</a></p></div></div></section>
+
+<section id="skills"><h2>Technical skills</h2><div class="row"><h3>🗄️ Database</h3><div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span></div></div><div class="row"><h3>💻 Programming</h3><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span></div></div><div class="row"><h3>📊 Visualisation</h3><div class="chips"><span>Power BI</span><span>Tableau</span><span>Streamlit</span><span>Plotly</span></div></div><div class="row"><h3>📗 Productivity</h3><div class="chips"><span>Microsoft Excel</span><span>Git</span><span>GitHub</span></div></div><div class="row"><h3>🔍 Analysis</h3><div class="chips"><span>Data Cleaning</span><span>Exploratory Data Analysis</span><span>KPI Reporting</span><span>Statistical Analysis</span></div></div></section>
+<section id="sql"><h2>SQL examples</h2><p class="mute">Example queries with pre-computed outputs on made-up sample data. Nothing runs in your browser.</p><details class="box" open><summary>Sample dataset</summary><div class="tw"><table><tr><th>id</th><th>name</th><th>city</th></tr><tr><td>1</td><td>Asha</td><td>Chennai</td></tr><tr><td>2</td><td>Ravi</td><td>Madurai</td></tr><tr><td>3</td><td>Meena</td><td>Chennai</td></tr></table></div><div class="tw"><table><tr><th>id</th><th>customer_id</th><th>amount</th></tr><tr><td>101</td><td>1</td><td>500</td></tr><tr><td>102</td><td>2</td><td>300</td></tr><tr><td>103</td><td>1</td><td>700</td></tr><tr><td>104</td><td>3</td><td>400</td></tr></table></div></details><details class="box"><summary>SELECT and WHERE</summary><pre>SELECT id, amount
+FROM orders
+WHERE amount &gt; 350;</pre><button type="button" class="btn copy">Copy SQL</button><p class="mute">Sample output</p><div class="tw"><table><tr><th>id</th><th>amount</th></tr><tr><td>101</td><td>500</td></tr><tr><td>103</td><td>700</td></tr><tr><td>104</td><td>400</td></tr></table></div></details><details class="box"><summary>GROUP BY</summary><pre>SELECT customer_id, SUM(amount) AS total
+FROM orders
+GROUP BY customer_id;</pre><button type="button" class="btn copy">Copy SQL</button><p class="mute">Sample output</p><div class="tw"><table><tr><th>customer_id</th><th>total</th></tr><tr><td>1</td><td>1200</td></tr><tr><td>2</td><td>300</td></tr><tr><td>3</td><td>400</td></tr></table></div></details><details class="box"><summary>JOIN</summary><pre>SELECT c.city, SUM(o.amount) AS total
+FROM orders o
+JOIN customers c ON c.id = o.customer_id
+GROUP BY c.city;</pre><button type="button" class="btn copy">Copy SQL</button><p class="mute">Sample output</p><div class="tw"><table><tr><th>city</th><th>total</th></tr><tr><td>Chennai</td><td>1600</td></tr><tr><td>Madurai</td><td>300</td></tr></table></div></details><details class="box"><summary>CTE</summary><pre>WITH t AS (
+  SELECT customer_id, SUM(amount) AS total
+  FROM orders GROUP BY customer_id
+)
+SELECT * FROM t WHERE total &gt; 350;</pre><button type="button" class="btn copy">Copy SQL</button><p class="mute">Sample output</p><div class="tw"><table><tr><th>customer_id</th><th>total</th></tr><tr><td>1</td><td>1200</td></tr><tr><td>3</td><td>400</td></tr></table></div></details><details class="box"><summary>Window function</summary><pre>SELECT id, amount,
+  RANK() OVER (ORDER BY amount DESC) AS rnk
+FROM orders;</pre><button type="button" class="btn copy">Copy SQL</button><p class="mute">Sample output</p><div class="tw"><table><tr><th>id</th><th>amount</th><th>rnk</th></tr><tr><td>103</td><td>700</td><td>1</td></tr><tr><td>101</td><td>500</td><td>2</td></tr><tr><td>104</td><td>400</td><td>3</td></tr><tr><td>102</td><td>300</td><td>4</td></tr></table></div></details><h3 style="margin-top:32px">Real queries from my projects</h3><div class="box"><h3>Monthly revenue and growth</h3><p class="mute">Real query and output from the e-commerce project repository. Excerpt: the first six months of 2017.</p><pre>WITH monthly AS (
+    SELECT o.order_month,
+           ROUND(SUM(i.price), 2)        AS revenue,
+           COUNT(DISTINCT o.order_id)    AS orders
+    FROM orders o
+    JOIN order_items i ON i.order_id = o.order_id
+    WHERE o.order_status = &#x27;delivered&#x27;
+    GROUP BY o.order_month
+)
+SELECT order_month, revenue, orders,
+       ROUND(100.0 * (revenue - LAG(revenue) OVER (ORDER BY order_month))
+             / LAG(revenue) OVER (ORDER BY order_month), 1) AS mom_growth_pct
+FROM monthly
+ORDER BY order_month</pre><p><strong>Actual output</strong></p><div class="tw"><table><tr><th>order_month</th><th>revenue</th><th>orders</th><th>mom_growth_pct</th></tr><tr><td>2017-01</td><td>111798.36</td><td>750</td><td>1025573.0</td></tr><tr><td>2017-02</td><td>234223.4</td><td>1653</td><td>109.5</td></tr><tr><td>2017-03</td><td>359198.85</td><td>2546</td><td>53.4</td></tr><tr><td>2017-04</td><td>340669.68</td><td>2303</td><td>-5.2</td></tr><tr><td>2017-05</td><td>489338.25</td><td>3546</td><td>43.6</td></tr><tr><td>2017-06</td><td>421923.37</td><td>3135</td><td>-13.8</td></tr></table></div></div><div class="box"><h3>Payment methods</h3><p class="mute">Real query and output from the e-commerce project repository. First four rows of the output.</p><pre>SELECT p.payment_type,
+       COUNT(DISTINCT p.order_id)                                   AS orders,
+       ROUND(SUM(p.payment_value), 2)                               AS total_paid,
+       ROUND(100.0 * COUNT(DISTINCT p.order_id)
+             / SUM(COUNT(DISTINCT p.order_id)) OVER (), 1)          AS pct_of_orders
+FROM payments p
+JOIN orders o ON o.order_id = p.order_id
+WHERE o.order_status = &#x27;delivered&#x27;
+GROUP BY p.payment_type
+ORDER BY orders DESC</pre><p><strong>Actual output</strong></p><div class="tw"><table><tr><th>payment_type</th><th>orders</th><th>total_paid</th><th>pct_of_orders</th></tr><tr><td>credit_card</td><td>74304</td><td>12101094.88</td><td>75.3</td></tr><tr><td>boleto</td><td>19191</td><td>2769932.58</td><td>19.5</td></tr><tr><td>voucher</td><td>3679</td><td>343013.19</td><td>3.7</td></tr><tr><td>debit_card</td><td>1485</td><td>208421.12</td><td>1.5</td></tr></table></div></div><div class="box"><h3>Revenue by state</h3><p class="mute">Real query and output from the e-commerce project repository. First five rows of the output.</p><pre>SELECT RANK() OVER (ORDER BY SUM(i.price) DESC)               AS rank,
+       c.customer_state                                       AS state,
+       ROUND(SUM(i.price), 2)                                 AS revenue,
+       COUNT(DISTINCT o.order_id)                             AS orders,
+       ROUND(100.0 * SUM(i.price) / SUM(SUM(i.price)) OVER (), 1) AS share_pct
+FROM orders o
+JOIN customers c   ON c.customer_id = o.customer_id
+JOIN order_items i ON i.order_id = o.order_id
+WHERE o.order_status = &#x27;delivered&#x27;
+GROUP BY c.customer_state
+ORDER BY revenue DESC
+LIMIT 10</pre><p><strong>Actual output</strong></p><div class="tw"><table><tr><th>rank</th><th>state</th><th>revenue</th><th>orders</th><th>share_pct</th></tr><tr><td>1</td><td>SP</td><td>5067633.16</td><td>40501</td><td>38.3</td></tr><tr><td>2</td><td>RJ</td><td>1759651.13</td><td>12350</td><td>13.3</td></tr><tr><td>3</td><td>MG</td><td>1552481.83</td><td>11354</td><td>11.7</td></tr><tr><td>4</td><td>RS</td><td>728897.47</td><td>5345</td><td>5.5</td></tr><tr><td>5</td><td>PR</td><td>666063.51</td><td>4923</td><td>5.0</td></tr></table></div></div><div class="box"><h3>Repeat customers</h3><p class="mute">Real query and output from the e-commerce project repository. Full output.</p><pre>WITH cust AS (
+    SELECT c.customer_unique_id, COUNT(DISTINCT o.order_id) AS n_orders
+    FROM orders o
+    JOIN customers c ON c.customer_id = o.customer_id
+    WHERE o.order_status = &#x27;delivered&#x27;
+    GROUP BY c.customer_unique_id
+)
+SELECT COUNT(*)                                                         AS customers,
+       SUM(CASE WHEN n_orders &gt; 1 THEN 1 ELSE 0 END)                    AS repeat_customers,
+       ROUND(100.0 * SUM(CASE WHEN n_orders &gt; 1 THEN 1 ELSE 0 END) / COUNT(*), 2) AS repeat_rate_pct
+FROM cust</pre><p><strong>Actual output</strong></p><div class="tw"><table><tr><th>customers</th><th>repeat_customers</th><th>repeat_rate_pct</th></tr><tr><td>93358</td><td>2801</td><td>3.0</td></tr></table></div></div></section>
+<section id="cleaning"><h2>Data cleaning approach</h2><p>Cleaning rules from my e-commerce project’s script (Olist data). The repository doesn’t publish exact before-and-after row counts, so this shows the rules, not measured results.</p><div class="tw"><table><tr><th>Check</th><th>Typical raw issue</th><th>After cleaning</th></tr><tr><td>Dates</td><td>Stored as text</td><td>Converted to datetime</td></tr><tr><td>Orders and items</td><td>Possible repeated IDs</td><td>One row per key</td></tr><tr><td>Payments</td><td>Possible duplicate rows</td><td>Duplicates removed</td></tr><tr><td>Reviews</td><td>Several per order possible</td><td>Last review kept per order</td></tr><tr><td>Delivery delay</td><td>Not a column</td><td>Late flag derived</td></tr><tr><td>Categories</td><td>Missing or untranslated</td><td>English name, original or “unknown”</td></tr></table></div></section>
+
+
+<section id="certificates"><h2>Certificates</h2><div class="certs"><article><h3>Python Mega Course</h3><p>Udemy, October 2026</p><p class="links"><a aria-label="Verify Python Mega Course certificate" href="https://ude.my/UC-2b3ad607-a57d-42f1-b8ad-0dc7feee0485" target="_blank" rel="noopener">Verify certificate</a></p></article><article><h3>Data Science &amp; Data Analytics Internship</h3><p>AENEXZ, issued 17 November 2026 (ID AENEINT-261315)</p><p class="links"><a aria-label="Verify Data Science &amp; Data Analytics Internship certificate" href="https://drive.google.com/file/d/17PcF3NwAxfvPZfERO7eILrg5dE4sdiId/view?usp=drivesdk" target="_blank" rel="noopener">Verify certificate</a></p></article><article><a href="https://courses.cognitiveclass.ai/certificates/1ceb00007ff7492f996f7c87c3c8a4b6" target="_blank" rel="noopener" class="prev"><img src="images/ibm-data-visualization-with-r-certificate.jpg" alt="IBM Data Visualization with R certificate"></a><h3>Data Visualization with R</h3><p>IBM, Cognitive Class, 3 May 2025</p><p class="links"><a aria-label="Verify Data Visualization with R certificate" href="https://courses.cognitiveclass.ai/certificates/1ceb00007ff7492f996f7c87c3c8a4b6" target="_blank" rel="noopener">Verify certificate</a></p></article><article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/nasscom-digital-101-journey-certificate-awarded-.jpg" alt="NASSCOM Digital 101 Journey certificate awarded to Madhava Vignesh"></button><h3>Digital 101 Journey</h3><p>NASSCOM, 17 January 2024 (ID FSP/2024/1/145788)</p><p class="links"><a href="https://futureskillsprime.in/" target="_blank" rel="noopener" aria-label="Open the FutureSkills Prime website">Issuer website</a></p></article><article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/credo-systemz-full-stack-development-certificate.jpg" alt="Credo Systemz Full Stack Development certificate awarded to Madhava Vignesh"></button><h3>Full-Stack Development</h3><p>Credo Systemz, October 2024 (ID CSZ2024602)</p><p class="links"><a href="https://www.credosystemz.com" target="_blank" rel="noopener" aria-label="Open the Credo Systemz website">Issuer website</a></p></article><article><button type="button" class="zoom" aria-label="Enlarge image"><img src="images/iccet-2026-certificate-of-presentation-awarded-t.jpg" alt="ICCET 2026 Certificate of Presentation awarded to Madhava Vignesh S"></button><h3>ICCET 2026 Certificate of Presentation</h3><p>22 and 23 March 2026, Chennai</p></article></div></section>
+
+<section id="contact"><h2>Get in touch</h2><p>I’m looking for an entry-level data analyst role. Email me at <a href="mailto:mdhvvgnsh04@gmail.com">mdhvvgnsh04@gmail.com</a> or call <a href="tel:+919787898755">+91 97878 98755</a>.</p>
+<div class="btns" style="margin-top:20px"><a href="mailto:mdhvvgnsh04@gmail.com">Email me</a><a href="tel:+919787898755">Call me</a><a href="https://linkedin.com/in/madhavavignesh" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/madhavavignesh04" target="_blank" rel="noopener">GitHub</a></div><p><strong>Available for Data Analyst Opportunities.</strong></p><p class="btns"><a href="#" class="cv" role="button">Download Resume</a></p><div class="form"><label>Your name<input id="fn" autocomplete="name"></label><label>Message<textarea id="fm" rows="4"></textarea></label><button type="button" class="btn" id="sm">Send message</button><a class="btn" id="send" href="mailto:mdhvvgnsh04@gmail.com">Open in your email app</a><a class="btn" id="gm" href="https://mail.google.com/mail/?view=cm&to=mdhvvgnsh04@gmail.com" target="_blank" rel="noopener">Compose in Gmail</a><p id="fs" aria-live="polite"></p></div></section>
+<script>
+const R=document.documentElement;
+document.getElementById('mode').onclick=()=>{const d=R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;R.dataset.theme=d?'light':'dark'};
+const links=[...document.querySelectorAll('nav a:not(.cv)')];
+function spy(){let c;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.35)c=a});links.forEach(a=>a.classList.toggle('on',a===c))}
+addEventListener('scroll',spy,{passive:true});spy();
+if('IntersectionObserver'in window){
+const c=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;c.unobserve(e.target);const el=e.target,n=+el.dataset.n;let t0;
+requestAnimationFrame(function f(t){t0=t0||t;const p=Math.min((t-t0)/1000,1);el.textContent=Math.round(n*p).toLocaleString('en-US')+(el.dataset.s||'');if(p<1)requestAnimationFrame(f)})}));
+document.querySelectorAll('[data-n]').forEach(el=>c.observe(el));
+}
+</script>
+<script>
+const Q=[
+['SELECT delivery, AVG(review_score)\nFROM orders\nGROUP BY delivery;',['delivery','stars'],[['On time','4.29<i style="width:86%"></i>'],['Late','2.55<i style="width:51%;background:#ff6f91"></i>']]],
+['SELECT project, tool\nFROM projects;',['project','tool'],[['Job Market Tracker','PostgreSQL'],['E-commerce Dashboard','Streamlit'],['GCC Retail Analytics','Tableau, Streamlit'],['Dark Web Framework (academic)','Django']]],
+['SELECT area, tools\nFROM skills;',['area','tools'],[['Query','SQL, PostgreSQL, MySQL'],['Analyse','Python, Pandas, Excel'],['Visualise','Power BI, Tableau, Plotly']]],
+["SELECT *\nFROM candidate\nWHERE status = 'available';",['field','value'],[['Start','Immediately'],['Relocation','Open'],['Remote','Open'],['Email','<a href="mailto:mdhvvgnsh04@gmail.com">mdhvvgnsh04@gmail.com</a>'],['Phone','<a href="tel:+919787898755">+91 97878 98755</a>']]]];
+const B=[...document.querySelectorAll('.qs button')];let T;
+function run(k){const[q,h,r]=Q[k],el=document.getElementById('qsql'),out=document.getElementById('res');
+B.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));clearInterval(T);out.innerHTML='';let n=matchMedia('(prefers-reduced-motion: reduce)').matches?q.length:0;
+T=setInterval(()=>{el.textContent=q.slice(0,n+=2);if(n>=q.length){clearInterval(T);out.innerHTML='<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(x=>'<tr>'+x.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}},20)}
+B.forEach((b,i)=>b.onclick=()=>run(i));run(0);
+</script>
+<dialog id="big"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
+<script>const d=document.getElementById('big');document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{const i=b.querySelector('img'),t=d.querySelector('img');t.src=i.src;t.alt=i.alt;d.showModal()});</script>
+<footer>© 2026 Madhava Vignesh S · <a href="#impact">Back to top</a></footer>
+<script>
+const CV="",NAME='Madhava_Vignesh_S_Resume.pdf';
+document.querySelectorAll('.copy').forEach(b=>b.onclick=()=>{const t=b.parentNode.querySelector('pre');navigator.clipboard.writeText(t.textContent).then(()=>b.textContent='Copied',()=>{getSelection().selectAllChildren(t);b.textContent='Selected, press copy'})});
+const send=document.getElementById('send');send.onclick=()=>{send.href='mailto:mdhvvgnsh04@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+document.getElementById('fn').value)+'&body='+encodeURIComponent(document.getElementById('fm').value)};
+(async()=>{const cv=[...document.querySelectorAll('.cv')];
+if(!window.claude){cv.forEach(a=>{a.href='Madhava_Vignesh_S_Resume.pdf';a.download=NAME});return}
+cv.forEach(a=>a.hidden=true);const d=await window.claude.use('downloads');if(!d)return;
+cv.forEach(a=>{a.hidden=false;a.onclick=e=>{e.preventDefault();d.save({filename:NAME,data:new Blob([Uint8Array.from(atob(CV),c=>c.charCodeAt(0))],{type:'application/pdf'})}).catch(()=>{})}})})();
+</script>
+<script>
+const FORM_URL='https://formsubmit.co/ajax/mdhvvgnsh04@gmail.com';
+(()=>{const q=id=>document.getElementById(id),v=()=>[q('fn').value.trim(),q('fm').value.trim()],E=encodeURIComponent,to='mdhvvgnsh04@gmail.com';
+q('gm').onclick=()=>{const[n,m]=v();q('gm').href='https://mail.google.com/mail/?view=cm&fs=1&to='+to+'&su='+E('Portfolio enquiry from '+n)+'&body='+E(m)};
+q('sm').onclick=async()=>{const[n,m]=v(),f=q('fs');if(!m){f.textContent='Please write a message first.';return}f.textContent='Sending…';
+try{const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n||'Portfolio visitor',message:m,_subject:'Portfolio enquiry from '+(n||'a visitor')})});
+if(!r.ok)throw 0;f.textContent='Message sent. Thank you!';q('fm').value=''}catch(e){f.textContent='Could not send from here. Please use the email buttons.'}};})();
+</script>
+</body></html>
